@@ -30,3 +30,16 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Paperlogy (font, from v0.32.0)
+
+`PromiseKeeper.dll` carries the Paperlogy font files `Paperlogy-5Medium.ttf` and
+`Paperlogy-7Bold.ttf`, unmodified, and writes them with their licence to
+`BepInEx\PromiseKeeper\fonts` (`Paperlogy-OFL.txt`). They are licensed under the SIL Open Font
+License, Version 1.1 (full text in `Paperlogy-OFL.txt`, also next to this file in the ZIP).
+
+```
+Copyright © 2024 PT&
+Paperlogy. Redesigned by Lee Juim, glyphs from Gmarket Sans & Montserrat.
+Source: https://freesentation.blog/paperlogyfont
+```
