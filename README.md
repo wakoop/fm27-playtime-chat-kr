@@ -11,12 +11,13 @@ Football Manager 27 BepInEx 모드. 출전시간을 약속받은 선수들이 �
 ## 필요한 것
 
 - Windows, Steam판 Football Manager 27 (27.1.1에서 확인)
+- PC 게임패스(Xbox 앱)판: 아직 확인한 사람이 없습니다. `fm.exe`가 있는 폴더(보통 `C:\XboxGames\Football Manager 27\Content`)에 BepInEx 6을 깔 수 있다면 같은 방법으로 쓸 수 있을 것으로 봅니다. 써 보셨다면 결과를 알려 주세요.
 - BepInEx 6 IL2CPP (be.793 이상). 설치한 뒤 게임을 한 번 켰다 꺼야 준비됩니다.
 
 ## 설치
 
 1. ZIP을 **모두 압축 풀기** 합니다.
-2. FM27을 끄고 `Install_FM27.cmd`를 실행합니다. Steam 게임 폴더를 스스로 찾고, 이전 버전은 백업한 뒤 바꿉니다.
+2. FM27을 끄고 `Install_FM27.cmd`를 실행합니다. Steam·게임패스 게임 폴더를 스스로 찾고(못 찾으면 `fm.exe`가 있는 폴더를 물어봄), 이전 버전은 백업한 뒤 바꿉니다.
 
 직접 설치하려면 ZIP의 `files\BepInEx` 폴더를 게임 폴더(`fm.exe`가 있는 곳)에 덮어 넣으면 됩니다.
 
