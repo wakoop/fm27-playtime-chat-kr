@@ -117,6 +117,8 @@ Football Manager 27 BepInEx 모드. 출전시간을 약속받은 선수들이 �
 
 게임을 끄고 `BepInEx\plugins\PromiseKeeper` 폴더를 지웁니다. 기록까지 지우려면 `BepInEx\PromiseKeeper`와 설정 파일도 지웁니다.
 
+> ☕ 모드가 마음에 드셨다면 후원해 주세요: [크티](https://ctee.kr/place/motta) · [투네이션](https://toon.at/donate/motta) (후원하지 않아도 모든 기능은 무료입니다)
+
 ## 고지
 
 일부 게임 읽기 코드는 Season Recap KR(MIT)에서 가져왔습니다. 모드 글꼴은 페이퍼로지(SIL Open Font License 1.1)입니다. 자세한 내용은 ZIP의 `THIRD-PARTY-NOTICES.md`.
